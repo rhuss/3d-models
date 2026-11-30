@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.superpowers/
+*.svg
+*.gcode
+.DS_Store
+.mcp.json
